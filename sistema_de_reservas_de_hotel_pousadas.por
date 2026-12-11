@@ -25,5 +25,28 @@ programa{
           escreva("Escolha uma opção: ")
           leia(opcao)
 
-            
+            escolha (opcao){
+
+                caso 1:
+                  escreva("\n===== QUARTOS =====\n")
+
+                  para (i = 0; i < 5; i++){
+
+                  escreva("Quarto ", quarto[i], " - ")
+
+                  se (status[i] == 0){
+                    escreva("Livre\n")
+                  }
+
+                  senao se (status[i] == 1){
+                  escreva("Ocupado\n")
+                  }
+
+                  senao{
+                  escreva("Em limpeza\n")
+                  }
+            }
+
+                    pare
+
                 
