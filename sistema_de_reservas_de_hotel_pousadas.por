@@ -114,4 +114,20 @@ caso 2:
                     }
                     pare
 
+caso 3:
+                    escreva("\n===== ALTERAR STATUS =====\n")
+                    escreva("Número do quarto (101 a 105): ")
+                    leia(numero)
+
+                    se (numero < 101 ou numero > 105){
+                        escreva("Quarto inválido!\n")
+                    }
+                    senao{
+                        i = numero - 101
+
+                        escreva("1 - Livre\n")
+                        escreva("2 - Ocupado\n")
+                        escreva("3 - Limpeza\n")
+                        escreva("Novo status: ")
+                        leia(opcao)
                 
