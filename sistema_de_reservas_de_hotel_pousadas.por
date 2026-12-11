@@ -130,4 +130,14 @@ caso 3:
                         escreva("3 - Limpeza\n")
                         escreva("Novo status: ")
                         leia(opcao)
+
+                        se (opcao >= 1 e opcao <= 3){
+                            status[i] = opcao - 1
+                            escreva("Status alterado com sucesso!\n")
+                        }
+                        senao{
+                            escreva("Opção inválida!\n")
+                        }
+                    }
+                    pare
                 
