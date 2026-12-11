@@ -1,8 +1,7 @@
 
-programa
-{
-	funcao inicio()
-	{
+programa{
+	funcao inicio(){
+
 		inteiro quarto[5]
 		inteiro status[5]
 		inteiro opcao, numero, dias, i
@@ -14,7 +13,7 @@ programa
 		{
 			quarto[i] = i + 101
 			status[i] = 0
-      
+
 		}
 
 		enquanto (verdadeiro)
