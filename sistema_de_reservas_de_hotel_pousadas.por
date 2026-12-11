@@ -2,8 +2,8 @@
 programa{
 	funcao inicio(){
 
-		inteiro quarto[5]
-		inteiro status[5]
+		inteiro quarto [5]
+		inteiro status [5]
 		inteiro opcao, numero, dias, i
 		real valorDiaria, total, desconto, valorFinal
 		cadeia hospede
