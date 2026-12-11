@@ -14,6 +14,7 @@ programa
 		{
 			quarto[i] = i + 101
 			status[i] = 0
+      
 		}
 
 		enquanto (verdadeiro)
